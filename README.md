@@ -1,6 +1,7 @@
 # CS 273 — Database Systems
 
 **Student:** Jane Smith
+
 **Course:** CS 273, Fall 2026
 **Instructor:** Amber Speer
 
